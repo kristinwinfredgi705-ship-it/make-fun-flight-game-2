@@ -1,8 +1,8 @@
 # make-fun-flight-game-2
 
 [![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
-[![make.fun rank · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
-[![make.fun reward · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![make.fun rank · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200/kristinwinfredgi705-ship-it/make-fun-flight-game-2/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![make.fun reward · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200/kristinwinfredgi705-ship-it/make-fun-flight-game-2/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
 **Aurora Ridge Rescue** — a complete original flight game for the desktop
 browser. Dawn is breaking over a snowbound alpine valley and three mountain
