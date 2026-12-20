@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Ridge Rescue — a flight game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #0a1230; font-family: system-ui, sans-serif;
+  }
+  #game { display: block; }
+  #fallback {
+    position: fixed; inset: auto 12px 12px 12px; color: #d9ecfa;
+    font-size: 14px; text-align: center; pointer-events: none;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.8);
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Aurora Ridge Rescue flight game"></canvas>
+<div id="fallback">Aurora Ridge Rescue — ENTER to take off · W/S throttle · arrows pitch and roll · SPACE drops a supply crate</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
